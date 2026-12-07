@@ -1,1 +1,1 @@
-{"log": {"offset": 216261, "sig": "d41d8cd98f00b204e9800998ecf8427e"}, "ban": {"offset": 0, "sig": "d0350c6eb5f9da51604143ff9ab19a9a"}, "_fails": 0, "_flood": {}}
+{"log": {"offset": 216261, "sig": "d41d8cd98f00b204e9800998ecf8427e"}, "ban": {"offset": 0, "sig": "d0350c6eb5f9da51604143ff9ab19a9a"}, "_fails": 1, "_flood": {}}
